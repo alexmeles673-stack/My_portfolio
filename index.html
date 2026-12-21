@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Alemayoh Melese (Alex), 3rd-year Information Systems student at University of Gondar (Tewodros Campus)." />
+  <title>Alemayoh Melese (Alex) — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+
+  <header class="header">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="#top">
+        <span class="brand-dot"></span>
+        <span>Alex.dev</span>
+      </a>
+
+      <button class="burger" id="burgerBtn" type="button" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <a href="#about" data-nav="about">About</a>
+        <a href="#education" data-nav="education">Education</a>
+        <a href="#skills" data-nav="skills">Skills</a>
+        <a href="#projects" data-nav="projects">Projects</a>
+        <a href="#contact" data-nav="contact">Contact</a>
+        <button class="theme-btn" id="themeToggle" type="button">Dark Mode</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-portrait-wrap reveal">
+        <div class="portrait-ring">
+          <div class="portrait-box" id="avatarContainer">
+            <img
+              id="profilePhoto"
+              src="assets/alex.jpg"
+              alt="Alemayoh Melese (Alex)"
+              onload="this.parentElement.classList.add('has-photo')"
+              onerror="this.parentElement.classList.remove('has-photo')"
+            />
+            <span class="avatar-fallback" id="avatarFallback">AM</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-center">
+        <span class="badge"></span>
+        <h1>Hi, I'm <span class="grad">Alemayehu</span><br /><span class="hero-subname">(Alex)</span></h1>
+        <p class="lead">
+          Information Systems Student at the University of Gondar — building database-driven
+          applications, desktop tools, object-oriented software, and practical systems.
+        </p>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#projects">Explore Projects</a>
+          <a class="btn btn-ghost" href="#contact">Get in Touch</a>
+          <button class="btn btn-ghost" id="copyTelegramBtn" type="button">Copy @alexismeles</button>
+          <button class="btn btn-ghost" id="printCvBtn" type="button">Print / Save PDF</button>
+        </div>
+
+        <div class="hero-social">
+          <a class="social-chip" href="https://t.me/alexismeles" target="_blank" rel="noopener noreferrer">Telegram • @alexismeles</a>
+          <a class="social-chip" href="https://wa.me/251925882774" target="_blank" rel="noopener noreferrer">WhatsApp • 0925882774</a>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <strong>3rd Yr</strong>
+            <span>Information Systems</span>
+          </div>
+          <div class="stat">
+            <strong id="projectCountStat">5</strong>
+            <span>Featured Projects</span>
+          </div>
+          <div class="stat">
+            <strong>6</strong>
+            <span>Core Languages</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section reveal">
+      <div class="section-head">
+        <h2>About Me</h2>
+        <p>Background, engineering mindset, and systems focus</p>
+      </div>
+      <div class="card">
+        <p>
+          I am Alemayoh Melese (Alex), a 3rd-year Information Systems student at the University of
+          Gondar (Tewodros Campus). I enjoy turning real-world workflows into structured software—from
+          relational databases and management systems to interactive desktop tools and games.
+        </p>
+      </div>
+    </section>
+
+    <section id="education" class="section reveal">
+      <div class="section-head">
+        <h2>Education &amp; Background</h2>
+        <p>Academic foundation and hands-on practice</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <span class="pill">University of Gondar</span>
+          <h3>BSc in Information Systems (3rd Year)</h3>
+          <p>
+            Tewodros Campus — focusing on database management systems, systems analysis &amp; design,
+            software engineering, and data structures.
+          </p>
+        </div>
+        <div class="card">
+          <span class="pill">Systems &amp; Security</span>
+          <h3>Applied Engineering Practice</h3>
+          <p>
+            Designing schemas, building GUIs, debugging runtime environments, and practicing
+            security-aware application workflows.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section reveal">
+      <div class="section-head">
+        <h2>Core Technical Skills</h2>
+        <p>Languages, computer science fundamentals, and tooling</p>
+      </div>
+      <div class="grid-3">
+        <div class="card skill-card">
+          <h3>Programming Languages</h3>
+          <p>C++, Java, C#, HTML5, CSS3, JavaScript</p>
+          <div class="meter"><span style="--w: 88%"></span></div>
+          <div class="tags">
+            <span class="tag">Java</span>
+            <span class="tag">C++</span>
+            <span class="tag">C#</span>
+            <span class="tag">JS</span>
+          </div>
+        </div>
+        <div class="card skill-card">
+          <h3>Core Concepts</h3>
+          <p>Data Structures &amp; Algorithms (Linked Lists, BST, Stacks, Queues), OOP</p>
+          <div class="meter"><span style="--w: 84%"></span></div>
+          <div class="tags">
+            <span class="tag">DSA</span>
+            <span class="tag">OOP</span>
+            <span class="tag">Analysis</span>
+          </div>
+        </div>
+        <div class="card skill-card">
+          <h3>Databases &amp; Tools</h3>
+          <p>MySQL, XAMPP, VS Code, Apache NetBeans, Visual Studio, VirtualBox</p>
+          <div class="meter"><span style="--w: 86%"></span></div>
+          <div class="tags">
+            <span class="tag">MySQL</span>
+            <span class="tag">NetBeans</span>
+            <span class="tag">VS Code</span>
+            <span class="tag">VirtualBox</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section reveal">
+      <div class="section-head row-head">
+        <div>
+          <h2>Featured Projects</h2>
+          <p>Filter, search, or click any project card to inspect architecture and notes</p>
+        </div>
+        <div class="project-controls">
+          <input
+            type="search"
+            id="projectSearch"
+            class="search-input"
+            placeholder="Search projects or tags..."
+            aria-label="Search projects"
+          />
+          <div class="filters" role="tablist" aria-label="Filter projects">
+            <button class="filter-btn active" data-filter="all" type="button">All (5)</button>
+            <button class="filter-btn" data-filter="systems" type="button">Systems &amp; DB (2)</button>
+            <button class="filter-btn" data-filter="apps" type="button">Apps &amp; Games (3)</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2" id="projectsGrid">
+        <article class="card project-card" data-category="apps" data-project="calendar" data-search="ethiopian calendar date converter holidays web app live demo">
+          <div class="project-thumb">
+            <img src="assets/calendar.png" alt="Ethiopian Calendar preview" onerror="this.style.display='none'" />
+            <span class="thumb-placeholder">EC • CAL</span>
+          </div>
+          <div class="card-top">
+            <span class="pill">Web App</span>
+            <span class="inspect">Details →</span>
+          </div>
+          <h3>Ethiopian Calendar</h3>
+          <p>Interactive web calendar supporting Ethiopian dates, month navigation, and live GitHub Pages deployment.</p>
+          <div class="tags"><span class="tag">Live Demo</span><span class="tag">Calendar</span></div>
+        </article>
+
+        <article class="card project-card" data-category="apps" data-project="calculator" data-search="scientific calculator math logic ui">
+          <div class="project-thumb">
+            <img src="assets/calculator.png" alt="Scientific Calculator preview" onerror="this.style.display='none'" />
+            <span class="thumb-placeholder">SCI • CALC</span>
+          </div>
+          <div class="card-top">
+            <span class="pill">Utility</span>
+            <span class="inspect">Details →</span>
+          </div>
+          <h3>Scientific Calculator</h3>
+          <p>Expression calculator supporting arithmetic, scientific operations, and validation.</p>
+          <div class="tags"><span class="tag">Math Logic</span><span class="tag">UI</span></div>
+        </article>
+
+        <article class="card project-card" data-category="systems" data-project="salon" data-search="beauty women salon system crud management scheduling">
+          <div class="project-thumb">
+            <img src="assets/salon.png" alt="Beauty Women Salon System preview" onerror="this.style.display='none'" />
+            <span class="thumb-placeholder">SALON • CRM</span>
+          </div>
+          <div class="card-top">
+            <span class="pill">Management</span>
+            <span class="inspect">Details →</span>
+          </div>
+          <h3>Beauty Women Salon System</h3>
+          <p>Service scheduling, client records, and appointment management application.</p>
+          <div class="tags"><span class="tag">CRUD</span><span class="tag">Records</span></div>
+        </article>
+
+        <article class="card project-card" data-category="systems" data-project="market" data-search="local market information system database schema is">
+          <div class="project-thumb">
+            <img src="assets/market.png" alt="Local Market Information System preview" onerror="this.style.display='none'" />
+            <span class="thumb-placeholder">MARKET • DB</span>
+          </div>
+          <div class="card-top">
+            <span class="pill">Database</span>
+            <span class="inspect">Details →</span>
+          </div>
+          <h3>Local Market Information System</h3>
+          <p>Relational information system for tracking vendors, commodities, and pricing.</p>
+          <div class="tags"><span class="tag">Schema</span><span class="tag">IS</span></div>
+        </article>
+
+        <article class="card project-card" data-category="apps" data-project="ludo" data-search="ludo game oop state machine board">
+          <div class="project-thumb">
+            <img src="assets/ludo.png" alt="Ludo Game preview" onerror="this.style.display='none'" />
+            <span class="thumb-placeholder">LUDO • OOP</span>
+          </div>
+          <div class="card-top">
+            <span class="pill">Game</span>
+            <span class="inspect">Details →</span>
+          </div>
+          <h3>Ludo Game</h3>
+          <p>Interactive board game with dice state, turn rotation, piece rules, and win logic.</p>
+          <div class="tags"><span class="tag">OOP</span><span class="tag">State Machine</span></div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyProjects" hidden>No matching projects found.</p>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <div class="section-head">
+        <h2>Contact</h2>
+        <p>Direct channels and quick message composer</p>
+      </div>
+      <div class="grid-2">
+        <div class="card contact-box">
+          <h3>Direct Channels</h3>
+          <div class="channel">
+            <span>Telegram</span>
+            <a href="https://t.me/alexismeles" target="_blank" rel="noopener noreferrer">@alexismeles</a>
+          </div>
+          <div class="channel">
+            <span>WhatsApp</span>
+            <a href="https://wa.me/251925882774" target="_blank" rel="noopener noreferrer">0925882774</a>
+          </div>
+          <div class="channel">
+            <span>Live Site</span>
+            <a href="https://alexmeles673-stack.github.io/ethiopian-calendar/" target="_blank" rel="noopener noreferrer">ethiopian-calendar</a>
+          </div>
+          <button class="btn btn-ghost full" id="copyPhoneBtn" type="button">Copy WhatsApp Number</button>
+        </div>
+
+        <form class="card form-box" id="quickMsgForm">
+          <h3>Quick Note</h3>
+          <label>
+            Your Name
+            <input type="text" id="senderName" placeholder="e.g., Selam" required />
+          </label>
+          <label>
+            Message
+            <textarea id="senderMsg" rows="3" placeholder="Hi Alex, I'd like to connect..." required></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Open in Telegram</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Alemayoh Melese (Alex) • Information Systems Portfolio
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
+
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <span class="pill" id="modalCategory">Project</span>
+        <button class="close-btn" id="closeModal" type="button" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-preview" id="modalPreview">
+        <img id="modalImg" src="" alt="" />
+      </div>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <div class="modal-meta" id="modalMeta"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
